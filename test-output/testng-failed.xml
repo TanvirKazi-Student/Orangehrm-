@@ -3,13 +3,13 @@
 <suite name="Failed suite [Default suite]" guice-stage="DEVELOPMENT">
   <test thread-count="5" name="Default test(failed)">
     <classes>
-      <class name="OrangHRM.HomeModule">
+      <class name="OrangHRM.AdminModule">
         <methods>
           <include name="preCondition"/>
           <include name="login"/>
-          <include name="tc001"/>
+          <include name="tc_001"/>
         </methods>
-      </class> <!-- OrangHRM.HomeModule -->
+      </class> <!-- OrangHRM.AdminModule -->
     </classes>
   </test> <!-- Default test(failed) -->
 </suite> <!-- Failed suite [Default suite] -->

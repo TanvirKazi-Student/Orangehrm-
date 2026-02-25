@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [Suite]" guice-stage="DEVELOPMENT">
+  <test thread-count="5" parallel="classes" name="Test(failed)">
+    <classes>
+      <class name="OrangHRM.HomeModule">
+        <methods>
+          <include name="preCondition"/>
+          <include name="login"/>
+          <include name="tc001"/>
+          <include name="postCondition"/>
+          <include name="logout"/>
+        </methods>
+      </class> <!-- OrangHRM.HomeModule -->
+      <class name="OrangHRM.LoginModule">
+        <methods>
+          <include name="tc_010"/>
+          <include name="tc_014"/>
+          <include name="tc_003"/>
+          <include name="postCondition"/>
+          <include name="tc_009"/>
+          <include name="tc_008"/>
+          <include name="preCondition"/>
+          <include name="tc_013"/>
+          <include name="tc_002"/>
+          <include name="tc_012"/>
+          <include name="tc_001"/>
+          <include name="tc_011"/>
+          <include name="tc_018"/>
+          <include name="tc_007"/>
+          <include name="tc_017"/>
+          <include name="tc_006"/>
+          <include name="tc_016"/>
+          <include name="tc_005"/>
+          <include name="tc_015"/>
+          <include name="tc_004"/>
+        </methods>
+      </class> <!-- OrangHRM.LoginModule -->
+      <class name="OrangHRM.AdminModule">
+        <methods>
+          <include name="preCondition"/>
+          <include name="login"/>
+          <include name="postCondition"/>
+          <include name="tc_001"/>
+          <include name="logout"/>
+        </methods>
+      </class> <!-- OrangHRM.AdminModule -->
+    </classes>
+  </test> <!-- Test(failed) -->
+</suite> <!-- Failed suite [Suite] -->
