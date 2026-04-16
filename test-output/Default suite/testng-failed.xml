@@ -7,7 +7,9 @@
         <methods>
           <include name="preCondition"/>
           <include name="login"/>
+          <include name="postCondition"/>
           <include name="tc_001"/>
+          <include name="logout"/>
         </methods>
       </class> <!-- OrangHRM.AdminModule -->
     </classes>

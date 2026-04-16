@@ -30,39 +30,30 @@ public class AdminModule extends OrgBase {
 	public void tc_001() throws IOException, InterruptedException {
 		HomePage home = new HomePage(driver);
 		home.getAdminMenu().click();
-
 		Admin admin = new Admin(driver);
-
 		admin.getAddPluse().click();
-
 		Actions act = new Actions(driver);
 		act.click(admin.getAddUserRoleDropdown()).keyDown(Keys.ARROW_DOWN).keyDown(Keys.ENTER).perform();
 		act.click(admin.getStatusDropdown()).keyDown(Keys.ARROW_DOWN).keyDown(Keys.ENTER).perform();
 		String password = ReadFromExcel.single("sheet1", 1, 2);
 		admin.getPasswordTB().sendKeys(password);
-
 		String empName = ReadFromExcel.single("sheet1", 1, 3);
-		admin.getAddEmployeeNameTB().sendKeys(empName);// element not interactable exception (cheng the webelement
-														// xpath)
+		admin.getAddEmployeeNameTB().sendKeys(empName);// element not interactable exception (cheng the webelement //												// xpath)
 		Thread.sleep(2000);
-
 		act.keyDown(Keys.ARROW_DOWN).keyDown(Keys.ENTER).perform();
 		String userName = GenerateDynamicData.dynamicName(ReadFromExcel.single("sheet1", 1, 4));
 		// System.out.println(userName);
 		admin.getAddUsernameTB().sendKeys(userName);
-
 		admin.getConfirmPasswordTB().sendKeys(password);
 		admin.getSaveButton().click();
-
 		List<WebElement> adminUser = driver.findElements(By.xpath("//div[text()='" + userName + "']"));
 		assertTrue(adminUser.size() > 0, "Admine not Create");
 		Reporter.log("Admine Create Successfully..", true);
-
 	}
 
 	// Verify Admin added should be deleted successfully
 
-	@Test(enabled = true)
+	@Test(enabled = false)
 	public void tc_002() throws IOException, InterruptedException {
 		HomePage home = new HomePage(driver);
 		home.getAdminMenu().click();

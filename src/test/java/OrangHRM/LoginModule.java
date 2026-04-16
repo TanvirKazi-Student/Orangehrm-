@@ -300,7 +300,7 @@ public class LoginModule extends OrgBaseLogin {
 	}
 
 	// verify Cancel Button is Enabled
-	@Test(priority = 27, enabled = false)
+	@Test(priority = 27, enabled = true)
 	public void tc_28() {
 		Login login = new Login(driver);
 		login.getForgotPassword().click();
